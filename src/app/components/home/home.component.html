@@ -1,0 +1,27 @@
+<div class="home-container">
+  <nz-card [nzBordered]="false" class="welcome-card">
+    <div class="welcome-header">
+      <span nz-icon nzType="rocket" nzTheme="twotone" class="hero-icon"></span>
+      <h1>Welcome to Todo App</h1>
+      <p>Organize your tasks efficiently with our simple todo application.</p>
+    </div>
+
+    <nz-divider></nz-divider>
+
+    <div class="features-list">
+      <div *ngFor="let feature of features" class="feature-item">
+        <span nz-icon [nzType]="feature.icon" nzTheme="outline" class="feature-icon"></span>
+        <span>{{ feature.text }}</span>
+      </div>
+    </div>
+
+    <nz-divider></nz-divider>
+
+    <div class="cta-section">
+      <button nz-button nzType="primary" nzSize="large" routerLink="/todos">
+        <span nz-icon nzType="arrow-right" nzTheme="outline"></span>
+        Get Started
+      </button>
+    </div>
+  </nz-card>
+</div>

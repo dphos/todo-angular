@@ -1,0 +1,35 @@
+.todo-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.add-todo-section {
+  width: 100%;
+}
+
+.todo-input {
+  width: 100%;
+  min-width: 300px;
+}
+
+.stats-section {
+  margin: 16px 0;
+}
+
+.completed-item {
+  background-color: #f6ffed;
+}
+
+.completed-text {
+  text-decoration: line-through;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+nz-list-item {
+  padding: 16px 0;
+  transition: background-color 0.3s;
+}
+
+nz-list-item:hover {
+  background-color: #fafafa;
+}
